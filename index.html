@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My personal portfolio website</title>
+    <meta name="description" content="My personal portfolio website">
+<meta name="keywords" content="portfolio, web development, HTML, CSS,
+JavaScript">
+<meta name="author" content="Student Name">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header class="main-header">
+  <nav class="nav-container">
+    <img src="images.webp" alt="" class="hijab-img">
+    <h1 class="logo">My Portfolio</h1>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<section id="hero" class="hero-section">
+  <div class="hero-content">
+    <img src="images.webp" alt="" class="hero-avatar">
+    <h2>Hello, I'm <span>Ghadeer Faour</span> 👋</h2>
+    <p> second year BITM student at Rafik Hariri University </p>
+    <button class="btn-primary" id="viewBtn">View Projects</button>
+  </div>
+</section>
+<section id="about" class="section">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-text">
+    I built few websites and a database system, mainly i love to make data analysis of business economics, and provide solutions.
+    i have excellent team leadership experience and always ready for new challenges.Always ready for communication and networking with others from different backgrounds and perspectives with my effective public speaking skills.I believe i would have a valuable contribution and leave a positive impression of myself. 
+  </p>
+</section>
+<section id="skills" class="section">
+  <h2 class="section-title">Skills</h2>
+  <div class="skills-container">
+    <div class="skill-box">HTML/CSS/JvaScript</div>
+    <div class="skill-box">Public Speaking</div>
+    <div class="skill-box">Leadership</div>
+    <div class="skill-box">SQL database</div>
+    <div class="skill-box">Project Management</div>
+    <div class="skill-box">Marketing techniques</div>
+    <div class="skill-box">Time Management</div>
+    <div class="skill-box">Microsoft Office</div>
+    <div class="skill-box">communication skills</div>
+  </div>
+</section>
+<section id="projects" class="section">
+  <h2 class="section-title">Projects</h2>
+  <div id="projectContainer" class="projects-grid"></div>
+</section>
+
+<section id="contact" class="section">
+  <h2 class="section-title">Contact Me</h2>
+
+  <form id="contactForm" class="contact-form">
+    <input type="text" id="nameInput" placeholder="Your Name">
+    <input type="email" id="emailInput" placeholder="Your Email">
+    <textarea id="messageInput" placeholder="Your Message"></textarea>
+    <button type="submit" class="btn-primary">Send</button>
+
+  </form>
+  <p> Email me directly:</p>
+
+<a href="mailto:ghdyrfawr@gmail.com" class="email-link">
+  ghdyrfawr@gmail.com
+</a>
+
+  <p id="formMessage"></p>
+</section>
+
+
+<footer class="footer">
+  <p>© 2026 Ghadeer | All Rights Reserved</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
